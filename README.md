@@ -1,4 +1,4 @@
-## Hi there 👋
+![Grails125's GitHub stats](https://github-immortality.vercel.app/api?username=Grails125)
 
 <!--
 **Grails125/Grails125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
